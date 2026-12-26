@@ -30,6 +30,5 @@ Ce banc teste automatiquement une carte d'alimentation linéaire programmable sa
 
 ## Résultat
 
-<img width="100%" alt="Rapport pytest-html" src="https://github.com/user-attachments/assets/7e8c0bfd-46c3-41eb-ba24-90ef3b4385c7" />
-
+<img width="1120" height="938" alt="image" src="https://github.com/user-attachments/assets/d7188283-35fd-458e-9ecd-4e8e18a081da" />
 
