@@ -30,4 +30,6 @@ Ce banc teste automatiquement une carte d'alimentation linéaire programmable sa
 
 ## Résultat
 
-Sur la carte testée en validation finale, la séquence complète a réussi **17/17 tests en ~2 min 20**, avec génération automatique du rapport HTML et sauvegarde des résultats en CSV.
+<img width="100%" alt="Rapport pytest-html" src="https://github.com/user-attachments/assets/7e8c0bfd-46c3-41eb-ba24-90ef3b4385c7" />
+
+
